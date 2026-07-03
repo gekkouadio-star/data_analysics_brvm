@@ -1,0 +1,22 @@
+# --- Moteurs de Séries et Données ---
+pandas>=2.2.0
+numpy>=1.24.0
+python-dateutil
+pytz
+
+# --- Analyse Technique & Statistiques ---
+scipy
+statsmodels
+
+# --- Interface et Visualisation ---
+streamlit
+plotly
+
+# --- Collecte (Scraping) ---
+requests
+beautifulsoup4
+lxml
+
+# --- Stockage (Parquet & Excel) ---
+pyarrow
+openpyxl
